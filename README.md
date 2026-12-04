@@ -5,6 +5,8 @@
 </p>
 
 <div align="center">
+
+[Open project directory](#engineering-project-notes) · [Contact](mailto:johncharlessarwi@gmail.com)
   <img src="assets/readme/project-motion.svg" width="100%" alt="JOHN CHARLES SARWI animated overview banner" />
 </div>
 
