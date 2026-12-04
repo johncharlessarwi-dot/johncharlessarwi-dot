@@ -495,3 +495,8 @@ I don't need to know everything today. I need to keep learning, building, and im
 ### Accessible project navigation
 
 Use the project directory and direct portfolio links above to explore work. The portfolio and project interfaces are being improved with keyboard-visible focus, mobile-friendly controls, and reduced-motion support.
+
+
+### Responsive reading
+
+Project descriptions and technical notes are organized for quick scanning on both desktop and mobile screens. Use the linked repositories for implementation details and current source code.
