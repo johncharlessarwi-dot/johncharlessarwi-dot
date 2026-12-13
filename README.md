@@ -490,3 +490,50 @@ I don't need to know everything today. I need to keep learning, building, and im
   <p><strong>Developer:</strong> <a href="https://john-charles-sarwi-portfolio.vercel.app/">John Charles Sarwi</a> · Tanzania</p>
 </div>
 <!-- End developer contact links -->
+
+
+---
+
+## 📚 Repository Directory
+
+A quick guide to the projects in this GitHub account. Open each repository to inspect its source, current status and documentation.
+
+| Repository | What it does |
+|---|---|
+| [john-services](https://github.com/johncharlessarwi-dot/john-services) | Tanzanian digital services platform with service bundles, pricing, order requests and WhatsApp support. |
+| [v0-john-online-services-overhaul](https://github.com/johncharlessarwi-dot/v0-john-online-services-overhaul) | Business platform connecting customers with JOHN ONLINE SERVICES digital services and support workflows. |
+| [ap-herbal-care](https://github.com/johncharlessarwi-dot/ap-herbal-care) | Responsive business website for A.P Herbal Care, presenting services, products and contact information. |
+| [solid](https://github.com/johncharlessarwi-dot/solid) | Project workspace; consult its README for the current implementation scope. |
+| [agentic-tourism-platform](https://github.com/johncharlessarwi-dot/agentic-tourism-platform) | SafariOS destination discovery, trip planning and traveller enquiry workspace for East African tourism. |
+| [whatsapp-ai-assistant](https://github.com/johncharlessarwi-dot/whatsapp-ai-assistant) | Python/Flask WhatsApp AI assistant with RAG, LLM routing and persistent memory. |
+| [john-online-services-1111111111](https://github.com/johncharlessarwi-dot/john-online-services-1111111111) | Digital service discovery, request submission, document upload, payment and tracking application. |
+| [JOHN-ATTENDANCE-SYSTEM](https://github.com/johncharlessarwi-dot/JOHN-ATTENDANCE-SYSTEM) | AFAMS academic attendance, student check-in, focus tools and institution reporting platform. |
+| [ismani_fpt_att](https://github.com/johncharlessarwi-dot/ismani_fpt_att) | Flask field practical training attendance tracker with HR reporting workflows. |
+| [johncharlessarwi-dot](https://github.com/johncharlessarwi-dot/johncharlessarwi-dot) | Developer profile, skills, project portfolio and contact information. |
+| [john-computer-science-academic-assistant](https://github.com/johncharlessarwi-dot/john-computer-science-academic-assistant) | Learning assistant workspace for computer science topics and academic study. |
+| [JOHN-AI-ENTERPRISES](https://github.com/johncharlessarwi-dot/JOHN-AI-ENTERPRISES) | Enterprise AI project workspace and documentation. |
+| [smartvote-platform](https://github.com/johncharlessarwi-dot/smartvote-platform) | Digital election management concept with voting and administration workflows. |
+| [nbc-soka](https://github.com/johncharlessarwi-dot/nbc-soka) | Tanzania NBC Premier League data collection for fixtures, results, teams and standings. |
+| [campusconnectapp](https://github.com/johncharlessarwi-dot/campusconnectapp) | Student community platform with marketplace, accommodation, events and messaging concepts. |
+| [johncharlessarwi.github.io](https://github.com/johncharlessarwi-dot/johncharlessarwi.github.io) | Personal developer portfolio, projects and enquiry workflows. |
+| [bee-keeper-studio-master](https://github.com/johncharlessarwi-dot/bee-keeper-studio-master) | Beekeeper Studio-related repository snapshot; review upstream provenance and license notices before reuse. |
+| [mwecau-digivote-vibecoder](https://github.com/johncharlessarwi-dot/mwecau-digivote-vibecoder) | MWECAU student digital voting project with MIT license and contributor attribution. |
+| [bizflow-ai](https://github.com/johncharlessarwi-dot/bizflow-ai) | AI-assisted business decision intelligence and scenario evaluation workspace. |
+| [fima-microfinance-management-system](https://github.com/johncharlessarwi-dot/fima-microfinance-management-system) | Microfinance management system for financial operations and customer/account workflows. |
+| [wpms](https://github.com/johncharlessarwi-dot/wpms) | Wambuxy Pharmaceutical Management System for pharmacy stock, batches, purchasing and sales. |
+| [safe-net](https://github.com/johncharlessarwi-dot/safe-net) | SafeNet RADIUS Manager for network authentication, authorization and accounting. |
+| [mwecau_digivote_laravel](https://github.com/johncharlessarwi-dot/mwecau_digivote_laravel) | Laravel-based MWECAU digital election workflow project under GPL-3.0. |
+| [django_snippe](https://github.com/johncharlessarwi-dot/django_snippe) | Django integration for Snippe payment and payout workflows. |
+| [JOB-CRAFT-AGENTIC-AI](https://github.com/johncharlessarwi-dot/JOB-CRAFT-AGENTIC-AI) | Career-aware CV builder with editable profiles, career pathways and PDF printing. |
+| [bhoke-agrovert-sytem](https://github.com/johncharlessarwi-dot/bhoke-agrovert-sytem) | Agrovet business system for agricultural input sales and operational workflows. |
+| [pms_wambura](https://github.com/johncharlessarwi-dot/pms_wambura) | PharmaFlow pharmacy platform for inventory, batch tracking, purchases and sales. |
+| [mwecau-financial-guider](https://github.com/johncharlessarwi-dot/mwecau-financial-guider) | Personal finance management concept for income, expenses, budgets, savings and debts. |
+| [techsavy-website](https://github.com/johncharlessarwi-dot/techsavy-website) | TECHSAVY storefront and IT services website for computer sales and service requests. |
+| [winga-msomi](https://github.com/johncharlessarwi-dot/winga-msomi) | MWECAU and KCMC student marketplace for product discovery and order management. |
+| [radio-hub-ea](https://github.com/johncharlessarwi-dot/radio-hub-ea) | MIT-licensed Swahili-first East African radio directory and PWA foundation. |
+| [receipt-generator](https://github.com/johncharlessarwi-dot/receipt-generator) | Tanzanian receipt generator with TZS calculations, PDF printing and partial payments. |
+| [john-autonomous-ai-developer](https://github.com/johncharlessarwi-dot/john-autonomous-ai-developer) | Autonomous development controller concept for authorized GitHub repositories. |
+| [restaurant-enterprise](https://github.com/johncharlessarwi-dot/restaurant-enterprise) | Restaurant operations platform for POS, orders, kitchen, reservations, inventory and reporting. |
+| [sauti-pay](https://github.com/johncharlessarwi-dot/sauti-pay) | Voice-first accessible payment sandbox with Kiswahili/English UI, Django API and PostgreSQL ledger. |
+
+> **Note:** Descriptions summarize the current repository documentation, not a guarantee that every feature is production-ready. Client-owned work, third-party code and contributor rights remain subject to their respective agreements and licenses.
