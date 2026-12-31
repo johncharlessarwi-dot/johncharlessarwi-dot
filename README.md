@@ -524,3 +524,13 @@ A quick guide to the projects in this GitHub account. Open each repository to in
 | [sauti-pay](https://github.com/johncharlessarwi-dot/sauti-pay) | Voice-first accessible payment sandbox with Kiswahili/English UI, Django API and PostgreSQL ledger. |
 
 > **Note:** Descriptions summarize the current repository documentation, not a guarantee that every feature is production-ready. Client-owned work, third-party code and contributor rights remain subject to their respective agreements and licenses.
+
+---
+
+## 🎉 Welcome 2027
+
+<p align="center">
+  <img src="https://cdn.pixabay.com/animation/2026/12/04/01/50/01-50-50-768_512.gif" alt="Animated Happy New Year 2027 celebration" width="280" />
+</p>
+
+<p align="center"><sub>2027 New Year animation by <a href="https://pixabay.com/gifs/new-year-happy-new-year-festivity-29499/">MissKaLem on Pixabay</a> · Pixabay Content License</sub></p>
